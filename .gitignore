@@ -1,0 +1,27 @@
+# ----------------------------
+# Backend ignores
+# ----------------------------
+
+# Ignore virtual environment
+/backend/myvenv/
+
+# Ignore environment file
+/backend/.env
+
+# Ignore Python cache files
+**/__pycache__/
+**/*.pyc
+
+# Ignore pycache in app subfolders
+/backend/app/**/__pycache__/
+
+# ----------------------------
+# Frontend ignores
+# ----------------------------
+
+# Node modules
+/frontend/node_modules/
+
+# Optional: frontend build directories
+/frontend/dist/
+/frontend/build/
